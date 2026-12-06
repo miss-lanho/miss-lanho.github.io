@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadDisplayName</key>
+  <string>Spotify Sora</string>
+  <key>PayloadDescription</key>
+  <string>Mở khóa quyền truy cập Spotify Premium 
+
+🌐 Website: misslanho.io.vn</string>
+  <key>PayloadIdentifier</key>
+  <string>com.sora.doh.itpitK0RIPOJNNxlDiApfpO2U1r1</string>
+  <key>PayloadOrganization</key>
+  <string>Sora Network</string>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>1A0CAF61-88D5-41F2-A5EA-72FA98256A6D</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key>
+      <string>com.apple.dnsSettings.managed</string>
+      <key>PayloadIdentifier</key>
+      <string>com.sora.doh.settings.itpitK0RIPOJNNxlDiApfpO2U1r1</string>
+      <key>PayloadUUID</key>
+      <string>FBE08022-25E7-411D-86CF-3253C81847D9</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>PayloadDisplayName</key>
+      <string>DNS-over-HTTPS Configuration</string>
+      <key>PayloadDescription</key>
+      <string>Cấu hình DNS-over-HTTPS (DoH)</string>
+      <key>DNSSettings</key>
+      <dict>
+        <key>DNSProtocol</key>
+        <string>HTTPS</string>
+        <key>ServerURL</key>
+        <string>https://dns.uplocket.io.vn/dns-query/d39cc9a55f11882418c57dcc6db0665133fec27e60e7539d0836f817afba689f</string>
+        <key>SupplementalMatchDomains</key>
+        <array>
+          <string>spclient.wg.spotify.com</string>
+          <string>spclient.spotify.com</string>
+          <string>gae2-spclient.spotify.com</string>
+          <string>gew4-spclient.spotify.com</string>
+          <string>guc3-spclient.spotify.com</string>
+          <string>apresolve.spotify.com</string>
+          <string>audio-ak-spotify-com.akamaized.net</string>
+          <string>gads.current.spotify.com</string>
+          <string>crashdump.spotify.com</string>
+          <string>adeventtracker.spotify.com</string>
+          <string>ads-fa.spotify.com</string>
+          <string>analytics.spotify.com</string>
+          <string>log.spotify.com</string>
+          <string>spotify.com</string>
+          <string>adclick.g.doubleclick.net</string>
+          <string>ad.doubleclick.net</string>
+          <string>pubads.g.doubleclick.net</string>
+          <string>securepubads.g.doubleclick.net</string>
+          <string>googleads.g.doubleclick.net</string>
+          <string>doubleclick.net</string>
+        </array>
+      </dict>
+    </dict>
+    <dict>
+      <key>PayloadType</key>
+      <string>com.apple.security.root</string>
+      <key>PayloadIdentifier</key>
+      <string>com.sora.root.ca</string>
+      <key>PayloadUUID</key>
+      <string>8F4C2B1A-6D3E-4A90-9C17-2B5E7A0D4F61</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+      <key>PayloadDisplayName</key>
+      <string>Custom Root CA</string>
+      <key>PayloadDescription</key>
+      <string>Sau khi cài hồ sơ, vào Cài đặt &gt; Giới thiệu &gt; Tin cậy chứng chỉ và bật chứng chỉ Custom Root CA.</string>
+      <key>PayloadContent</key>
+      <data>
+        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
+        FfUC8I42i2CZCyhCl0wl5S8=
+      </data>
+    </dict>
+  </array>
+</dict>
+</plist>
